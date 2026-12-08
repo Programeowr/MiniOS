@@ -1,0 +1,12 @@
+suite,policy,waiting_ticks,turnaround_ticks,response_ticks,throughput_jobs_per_tick,cpu_utilization,context_switches,page_faults,page_replacements,swap_reads,swap_writes,ram_utilization,final_counter,host_ms
+scheduling,fcfs,18.000000,26.000000,18.000000,0.125000,1.000000,5,,,,,,,1.312384
+scheduling,rr,14.800000,22.800000,4.800000,0.125000,1.000000,13,,,,,,,1.062581
+scheduling,sjf,7.000000,15.000000,7.000000,0.125000,1.000000,5,,,,,,,0.455532
+scheduling,srtf,6.800000,14.800000,6.200000,0.125000,1.000000,6,,,,,,,0.697311
+scheduling,priority,16.000000,24.000000,8.400000,0.125000,1.000000,8,,,,,,,1.371459
+scheduling,mlfq,14.200000,22.200000,4.200000,0.125000,1.000000,12,,,,,,,1.125452
+paging,fifo,,,,,,,14,11,6,5,1.000000,,9.849601
+paging,lru,,,,,,,12,9,5,4,1.000000,,7.999813
+paging,clock,,,,,,,13,10,6,5,1.000000,,10.794065
+synchronization,unlocked,0.000000,35.000000,0.000000,0.028571,1.000000,29,,,,,,1,0.757477
+synchronization,mutex,0.000000,47.000000,0.000000,0.021277,1.000000,31,,,,,,2,0.678552

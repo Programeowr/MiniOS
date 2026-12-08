@@ -1,0 +1,7 @@
+MOV r0, 19
+ADD r0, 25
+SUB r0, 2
+MOV r1, r0
+MOV r0, 27
+SYSCALL
+HALT

@@ -1,0 +1,6 @@
+MOV r0, 5
+MOV r1, 6
+SYSCALL
+MOV r0, 1
+MOV r1, 23
+SYSCALL
